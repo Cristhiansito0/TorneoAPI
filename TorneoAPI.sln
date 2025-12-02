@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TorneoAPI", "TorneoAPI\TorneoAPI.csproj", "{5B5C25A1-0A93-4F4E-BC5A-C393D94EF28F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B5C25A1-0A93-4F4E-BC5A-C393D94EF28F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B5C25A1-0A93-4F4E-BC5A-C393D94EF28F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B5C25A1-0A93-4F4E-BC5A-C393D94EF28F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B5C25A1-0A93-4F4E-BC5A-C393D94EF28F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B42F88D-26B7-43F7-B8D4-E508A5A46B09}
+	EndGlobalSection
+EndGlobal
